@@ -34,6 +34,12 @@ The fields are defined as follows:
 * **work**: String - the slug of the work title, which will be used by the reading interface to reference the work
 * **text**: Dict - the actual text of the document, nested as described in the **meta** parameter.   
 
+# Meta values taxonomy
+
+These are the acceptable meta values that our frontend will be built to save and render to the page: chapter, chapter-section book-chapter, book-chapter-section, book-line, and poem-line, fragment, fragment-line, line (as in plays).
+
+
+
 # More?
 
 Because it's challenging parsing all the documents in various formats, we've been trying to keep this as simple as possible. It may become necessary to include more data in the future. Addressing concerns here sooner rather than later will save a lot of headaches for everyone involved, so if you think of something that would be useful here, please open an issue. 

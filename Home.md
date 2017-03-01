@@ -1,1 +1,1 @@
-Welcome to the cltk_api wiki!
+[JSON data format specifications](https://github.com/cltk/cltk_api/wiki/JSON-data-format-specifications)
